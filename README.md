@@ -1,6 +1,6 @@
 # Various standalone solutions for Lazarus Free Pascal
 
-## Monochrome icon theming — Lazarus / Free Pascal demo
+## IconThemer - Monochrome icon theming — Lazarus / Free Pascal demo
 
 A small, complete Lazarus project showing how to take a set of **monochrome
 icons** (SVG or PNG masters) and load them into a single `TImageList` at
