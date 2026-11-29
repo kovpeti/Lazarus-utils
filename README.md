@@ -1,2 +1,2 @@
 # Lazarus-utils
- Various Lazarus standalone utis and solutions
+ Various Lazarus standalone utils and solutions

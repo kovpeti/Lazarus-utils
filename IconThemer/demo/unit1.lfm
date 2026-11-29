@@ -1,0 +1,70 @@
+object Form1: TForm1
+  Left = 320
+  Height = 660
+  Top = 180
+  Width = 900
+  Caption = 'Monochrome icon theming (BGRABitmap + TImageList)'
+  ClientHeight = 660
+  ClientWidth = 900
+  Position = poScreenCenter
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object TopPanel: TPanel
+    Left = 0
+    Height = 112
+    Top = 0
+    Width = 900
+    Align = alTop
+    BevelOuter = bvNone
+    ClientHeight = 112
+    ClientWidth = 900
+    TabOrder = 0
+    object LblColor: TLabel
+      Left = 8
+      Height = 18
+      Top = 10
+      Width = 105
+      Caption = 'Icon colour: clRed'
+    end
+    object ColorBtn: TColorButton
+      Left = 8
+      Height = 30
+      Top = 32
+      Width = 34
+      BorderWidth = 2
+      ButtonColorSize = 16
+      ButtonColor = clRed
+      OnColorChanged = ColorBtnColorChanged
+    end
+    object ChkTintAll: TCheckBox
+      Left = 8
+      Height = 22
+      Top = 74
+      Width = 369
+      Caption = 'Tint all icons (toolbar, list, main menu, popup menus, tabs)'
+      Checked = True
+      State = cbChecked
+      TabOrder = 0
+      OnChange = ChkTintAllChange
+    end
+    object LblHint: TLabel
+      Left = 8
+      Height = 18
+      Top = 96
+      Width = 490
+      Caption = 'Untick to show every icon plain black; the colour buttons only affect the tinted set.'
+    end
+  end
+  object MainImageList: TImageList
+    Height = 36
+    Width = 36
+    Left = 24
+    Top = 24
+  end
+  object MonoImageList: TImageList
+    Height = 36
+    Width = 36
+    Left = 88
+    Top = 24
+  end
+end
