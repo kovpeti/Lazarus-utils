@@ -8,7 +8,7 @@ menu, popup menus and page-control tabs.
 
 ![preview](preview.png)
 
-*Top: **Tint all icons** on, colour `clRed`. Bottom: the same form with the
+*Top: ** Tint all icons** on, colour `clRed`. Bottom: the same form with the
 option off, every icon plain monochrome black.*
 
 ## What it demonstrates
